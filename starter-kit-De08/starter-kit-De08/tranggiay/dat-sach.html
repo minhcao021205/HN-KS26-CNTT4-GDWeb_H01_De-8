@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt sách – Trang Giấy Books</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Trang Giấy Books</a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="index.html#sach-moi">Sách mới</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-sach.html">Đặt sách</a></li>
+        </ul>
+      </nav>
+      <form class="search-form" action="index.html" method="get">
+        <label for="tu-khoa">Tìm sách</label>
+        <input type="search" id="tu-khoa" name="tu_khoa" placeholder="Tên sách, tác giả...">
+        <button type="submit">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt sách</h1>
+    <form class="order-form" action="#" method="post">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="dien-thoai">Số điện thoại</label>
+        <input type="tel" id="dien-thoai" name="dien_thoai" required pattern="[0-9]{10,11}" title="Nhập số điện thoại gồm 10 hoặc 11 chữ số">
+      </p>
+      <p>
+        <label for="ngay-nhan">Ngày muốn nhận</label>
+        <input type="date" id="ngay-nhan" name="ngay_nhan" required>
+      </p>
+      <p>
+        <label for="ten-sach">Tên sách</label>
+        <select id="ten-sach" name="ten_sach" required>
+          <option value="">-- Chọn --</option>
+          <option value="Hành trình xanh">Hành trình xanh</option>
+          <option value="Lập trình cùng bé">Lập trình cùng bé</option>
+          <option value="Bầu trời đêm">Bầu trời đêm</option>
+          <option value="Bếp nhà mình">Bếp nhà mình</option>
+          <option value="Thành phố mèo">Thành phố mèo</option>
+        </select>
+      </p>
+      <p>
+        <label for="so-cuon">Số cuốn</label>
+        <input type="number" id="so-cuon" name="so_cuon" min="1" max="99" value="1" required>
+      </p>
+      <p>
+        <span class="form-label">Nhận hàng:</span>
+        <input type="radio" id="nhan-hang-giao" name="nhan_hang" value="giao" checked>
+        <label for="nhan-hang-giao">Giao tận nhà</label>
+        <input type="radio" id="nhan-hang-cua-hang" name="nhan_hang" value="cua_hang">
+        <label for="nhan-hang-cua-hang">Lấy tại cửa hàng</label>
+        <input type="radio" id="nhan-hang-buu-cuc" name="nhan_hang" value="buu_cuc">
+        <label for="nhan-hang-buu-cuc">Lấy ở bưu cục</label>
+      </p>
+      <p>
+        <span class="form-label">Thêm:</span>
+        <input type="checkbox" id="them-goi-qua" name="them" value="goi-qua">
+        <label for="them-goi-qua">Gói quà</label>
+        <input type="checkbox" id="them-thiep" name="them" value="thiep">
+        <label for="them-thiep">Thiệp</label>
+      </p>
+      <p>
+        <label for="dia-chi">Địa chỉ</label>
+        <textarea id="dia-chi" name="dia_chi" rows="4" maxlength="200"></textarea>
+      </p>
+      <p><button type="submit">Gửi yêu cầu đặt sách</button></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Trang Giấy Books – 26 Đinh Lễ, Hà Nội</p>
+      <p><a href="https://www.facebook.com/tranggiay.demo" target="_blank" rel="noopener">Facebook Trang Giấy Books</a></p>
+    </div>
+  </footer>
+</body>
+</html>
