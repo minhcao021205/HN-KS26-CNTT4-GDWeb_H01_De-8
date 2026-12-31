@@ -1,8 +1,8 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 08
-- **Họ tên:** ................................
-- **Lớp:** ................................
+- **Họ tên:** Vũ Cao Minh
+- **Lớp:** CNTT4
 - **Link repository:** ................................
 - **Hệ điều hành:** Windows
 - **Trình duyệt dùng để kiểm tra:** Chrome
